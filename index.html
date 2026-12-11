@@ -2,7 +2,7 @@
 <html lang="pt-BR">
 <head>
 <meta charset="utf-8">
-<meta http-equiv="Content-Security-Policy" content="default-src 'none'; script-src 'sha256-csBo6RQEza57/AadLhSsFsfJxMZ9i5Ih5BfO/C71uzk='; style-src 'sha256-O7Xc5kBzqNYlGNpyjVnYTlZHNgHvzxRPAofRLisuLoM=' https://fonts.googleapis.com; font-src https://fonts.gstatic.com; img-src 'self' data: https://images.pexels.com; base-uri 'none'; form-action 'none'; object-src 'none'; upgrade-insecure-requests">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; script-src 'sha256-/zbkrhGPGuDS2tRAi6kHlSPfe291Yi0CxlvanPpeoHE='; style-src 'sha256-O7Xc5kBzqNYlGNpyjVnYTlZHNgHvzxRPAofRLisuLoM=' https://fonts.googleapis.com; font-src https://fonts.gstatic.com; img-src 'self' data: https://images.pexels.com; base-uri 'none'; form-action 'none'; object-src 'none'; upgrade-insecure-requests">
 <meta name="referrer" content="strict-origin-when-cross-origin">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <meta name="robots" content="noindex, nofollow">
@@ -202,7 +202,7 @@ input,select,textarea{font:inherit;font-size:16px;min-height:44px;padding:8px 12
   <img src="https://images.pexels.com/photos/36676879/pexels-photo-36676879.jpeg?auto=compress&cs=tinysrgb&w=1600" alt="" aria-hidden="true" loading="lazy">
   <div class="wrap">
     <h2>Vamos desenhar o seu <em class="s">próximo espaço?</em></h2>
-    <div class="row"><button type="button" class="btn pri" data-open>Solicitar orçamento →</button><a class="btn" href="https://wa.me/" rel="noopener noreferrer">WhatsApp</a></div>
+    <div class="row"><button type="button" class="btn pri" data-open>Solicitar orçamento →</button><a class="btn" href="https://wa.me/5521973465154" rel="noopener noreferrer">WhatsApp (21) 97346-5154</a></div>
   </div>
 </section>
 
@@ -227,8 +227,8 @@ input,select,textarea{font:inherit;font-size:16px;min-height:44px;padding:8px 12
     <label>Nome<input id="fn" type="text" autocomplete="name"></label>
     <label>Tipo de projeto<select id="fk"><option>Residencial</option><option>Urbanismo</option><option>Interiores</option><option>Outro</option></select></label>
     <label>Conte sobre o projeto<textarea id="fm" rows="3"></textarea></label>
-    <a class="btn pri" id="wa" href="https://wa.me/" rel="noopener noreferrer" target="_blank">Enviar pelo WhatsApp →</a>
-    <p class="k kc">[WHATSAPP DO ESCRITÓRIO]</p>
+    <a class="btn pri" id="wa" href="https://wa.me/5521973465154" rel="noopener noreferrer" target="_blank">Enviar pelo WhatsApp →</a>
+    <p class="k kc">(21) 97346-5154</p>
   </div>
 </div>
 <script>
@@ -243,7 +243,7 @@ $('#cx').addEventListener('click',closeAll);ct.addEventListener('click',e=>{if(e
 $('#mb').addEventListener('click',()=>{const o=mm.classList.toggle('open');$('#mb').setAttribute('aria-expanded',o)});
 mm.querySelectorAll('a').forEach(a=>a.addEventListener('click',()=>mm.classList.remove('open')));
 document.addEventListener('keydown',e=>{if(e.key==='Escape')closeAll();if(gal.classList.contains('open')){if(e.key==='ArrowRight')show(cur+1);if(e.key==='ArrowLeft')show(cur-1)}});
-$('#wa').addEventListener('click',()=>{const n=$('#fn').value.trim(),k=$('#fk').value,m=$('#fm').value.trim();const t='Olá Carlos! '+(n?'Sou '+n+'. ':'')+'Projeto: '+k+'. '+m;$('#wa').href='https://wa.me/?text='+encodeURIComponent(t)});
+$('#wa').addEventListener('click',()=>{const n=$('#fn').value.trim(),k=$('#fk').value,m=$('#fm').value.trim();const t='Olá Carlos! '+(n?'Sou '+n+'. ':'')+'Projeto: '+k+'. '+m;$('#wa').href='https://wa.me/5521973465154?text='+encodeURIComponent(t)});
 })();
 
 (()=>{try{if(matchMedia('(prefers-reduced-motion: reduce)').matches||!('IntersectionObserver' in window))return;document.documentElement.classList.add('js');
